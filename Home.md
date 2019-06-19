@@ -1,0 +1,19 @@
+# Introducción / Introduction
+
+El objetivo del programa es poder traducir de manera simultanea a varios idioma a la vez desde una sola pantalla, y permita guardar las traducciones en una orden de transporte / The aim of the program is to be able to simultaneously translate several languages at the same time from a single screen, and allow to save the translations in a transport order.
+
+Actualmente el programa permite traducir los siguientes objetos: función, programa, clase, clase mensajes y objetos del diccionario. / Currently the program allows to translate the following objects: function, program, class, class messages and dictionary objects.
+
+Estos objetos se pueden ir ampliando añadiendo nuevos plugins. / These objects can be expanded by adding new plugins.
+
+# Sistema de Plugins / Plugins system
+
+Los plugins constan de dos clases: / The plugins consist of two classes:
+* ZCL_TRANSLATE_CMP --> Devuelve los componentes de un objeto. Por ejemplo, en una clase de mensaje devolvería los mensajes de manera indivual. / Returns the components of an object. For example, in a message class it would return messages individually.
+* ZCL_TRANSLATE_LXE --> Sirve para indicar el tipo de objeto de textos necesarios para poder recuperar los textos. Es la clase encargada de leer, grabar, gestionar las propuestas de texto y transportar. / It serves to indicate the type of object of texts necessary to be able to recover the texts. It is the class responsible for reading, recording, managing text proposals and transport.
+
+## Como añadir un nuevo plugin / How to add a new plugin
+
+* Crear una clase que herede de ZCL_TRANSLATE_CMP. / Create a class that inherits from ZCL_TRANSLATE_CMP.
+  * Sobrecargar el método GET_OBJECTS_TYPE para que devuelva el tipo de objeto: CLAS (clases), PROG (programas), etc. Este método se usa para la ayuda para búsqueda de tipos de objeto del programa. / Overload the GET_OBJECTS_TYPE method to return the type of object: CLAS (classes), PROG (programs), etc. This method is used to help search for object types of the program.
+   * Sobrecargar el método GET_COMPONENTS para que devuelva los componentes del objeto en las variables: MV_OBJ_NAME y MV_OBJECT. Si el objeto no tiene componentes se devuelve el objeto de las variables globales. / Overload the GET_COMPONENTS method so that it returns the components of the object in the variables: MV_OBJ_NAME and MV_OBJECT. If the object has no components, the object of the global variables is returned.
