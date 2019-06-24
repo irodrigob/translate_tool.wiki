@@ -36,3 +36,16 @@ El programa es el ZTRANSLATE_TOOL y la pantalla de selección se informarán los
 * Niveles de referencia: Indica el número de nivel de profundidad donde se buscarán objetos a traducir. / Reference levels: Indicates the depth level number where objects to be translated will be searched.
 
 ## Salida del programa / Output of program
+
+El programa se mostrará un listado con los siguientes campos fijos: / The program will display a list with the following fixed fields:
+
+* Tipo de objeto / Object type
+* Nombre del objeto / Object name
+* Tipo de objeto en la traducción / Object type in the translate
+* Clave de texto de traducción / Translation text key
+* Texto en el idioma de origen / Text in the source language
+
+Las siguientes columnas son los textos en los idioma de destino indicados. / The following columns are the texts in the indicated language of destination.
+
+Una vez los textos se han traducido hay que realizar los siguientes pasos: Confirmar traducción, grabar y dar al camión de transporte(si se ha introducido orden) / Once the texts have been translated, the following steps must be carried out: Confirm translation, record and give to the transport truck (if order has been entered)
+
