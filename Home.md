@@ -41,6 +41,8 @@ El programa es el ZTRANSLATE_TOOL y la pantalla de selección se informarán los
 
 El programa se mostrará un listado con los siguientes campos fijos: / The program will display a list with the following fixed fields:
 
+![Output list](https://github.com/irodrigob/translate_tool/blob/master/docs/translate_list.png)
+
 * Tipo de objeto / Object type
 * Nombre del objeto / Object name
 * Tipo de objeto en la traducción / Object type in the translate
@@ -49,5 +51,5 @@ El programa se mostrará un listado con los siguientes campos fijos: / The progr
 
 Las siguientes columnas son los textos en los idioma de destino indicados. / The following columns are the texts in the indicated language of destination.
 
-Una vez los textos se han traducido hay que realizar los siguientes pasos: Confirmar traducción, grabar y dar al camión de transporte(si se ha introducido orden) / Once the texts have been translated, the following steps must be carried out: Confirm translation, record and give to the transport truck (if order has been entered)
+Una vez los textos se han traducido hay que realizar los siguientes pasos: Confirmar traducción ![Confirm](https://github.com/irodrigob/translate_tool/blob/master/docs/proposal_button.png), grabar ![Save](https://github.com/irodrigob/translate_tool/blob/master/docs/save_button.png) y dar al camión de transporte (si se ha introducido orden) ![Transport](https://github.com/irodrigob/translate_tool/blob/master/docs/transport_button.png) / Once the texts have been translated, the following steps must be carried out: Confirm translation ![Confirm](https://github.com/irodrigob/translate_tool/blob/master/docs/proposal_button.png), record ![Save](https://github.com/irodrigob/translate_tool/blob/master/docs/save_button.png) and give to the transport truck (if order has been entered) ![Transport](https://github.com/irodrigob/translate_tool/blob/master/docs/transport_button.png)
 
