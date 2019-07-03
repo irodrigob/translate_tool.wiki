@@ -28,6 +28,8 @@ Los plugins constan de dos clases: / The plugins consist of two classes:
 ## Pantalla de selección / Selection screen
 El programa es el ZTRANSLATE_TOOL y la pantalla de selección se informarán los siguientes campos: / The program is the ZTRANSLATE_TOOL and the selection screen will inform the following fields:
 
+![Selection screen](https://github.com/irodrigob/translate_tool/blob/master/docs/selection_screen.png)
+
 * Tipo de objeto: CLAS para clases, PROG para programa, etc. / Type of object: CLAS for classes, PROG for program, etc.
 * Nombre del objeto: Nombre del objeto a traducir / Name of the object: Name of the object to be translated
 * Idioma de origen: Es el idioma original del objeto(Por defecto el idioma de logon), se puede cambiar mediante la ayuda para búsqueda. / Language of origin: It is the original language of the object (By default the language of logon), it can be changed by means of the help for search.
