@@ -6,6 +6,10 @@ Actualmente el programa permite traducir los siguientes objetos: función, progr
 
 Estos objetos se pueden ir ampliando añadiendo nuevos plugins. / These objects can be expanded by adding new plugins.
 
+# Prerequisitos / Prerequisites
+
+Versión ABAP 7.4 o superior / ABAP 7.4 or higher
+
 # Dependencias
 
 La herramienta de traducción necesita la clase ZCL_CA_DYNAMIC_TABLES que se puede descargar [aquí](https://github.com/irodrigob/utilities/tree/master/src/itab) / The translate tool needs the ZCL_CA_DYNAMIC_TABLES class that can be downloaded [here](https://github.com/irodrigob/utilities/tree/master/src/itab)
